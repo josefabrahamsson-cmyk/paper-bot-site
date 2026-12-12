@@ -1,0 +1,257 @@
+{
+ "A": {
+  "cash": 7.4,
+  "holdings": [
+   {
+    "ret": 23.2,
+    "ticker": "ATRC",
+    "weight": 11.4
+   },
+   {
+    "ret": 12.0,
+    "ticker": "FTNT",
+    "weight": 10.2
+   },
+   {
+    "ret": 1.7,
+    "ticker": "IPAR",
+    "weight": 9.5
+   },
+   {
+    "ret": 4.1,
+    "ticker": "EXEL",
+    "weight": 9.4
+   },
+   {
+    "ret": 0.3,
+    "ticker": "ETSY",
+    "weight": 9.3
+   },
+   {
+    "ret": 2.3,
+    "ticker": "RHI",
+    "weight": 9.3
+   },
+   {
+    "ret": 0.5,
+    "ticker": "FTDR",
+    "weight": 9.2
+   },
+   {
+    "ret": -0.9,
+    "ticker": "AXGN",
+    "weight": 9.1
+   },
+   {
+    "ret": -0.3,
+    "ticker": "CROX",
+    "weight": 7.7
+   },
+   {
+    "ret": 4.5,
+    "ticker": "SN",
+    "weight": 7.5
+   }
+  ],
+  "overrides": [],
+  "overrides_total": 0
+ },
+ "B": {
+  "all_trades": 6,
+  "pnl": 1.35,
+  "trades": 6,
+  "winrate": 33,
+  "wins": 2
+ },
+ "C": {
+  "breaker": false,
+  "cash": 69.4,
+  "closed": [],
+  "decisions": [
+   {
+    "date": "2026-12-03",
+    "orders": [
+     "buy 30 SHEL.L",
+     "buy 13 IB01.L"
+    ],
+    "view": "First run. The Fed is hiking, not cutting: a 25 bp hike to 4.00-4.25% on 9 Dec is ~95% priced after core PCE 3.3% and strong JOLTS, and the 10y Treasury is above 5%. That is pushing money out of tech (Nasdaq -0.7% on 2 Dec, Nvidia hit by China-export scrutiny) and into defensives. Mines and attacks on tankers in the Strait of Hormuz have lifted Brent to ~$96, and EU gas storage is below 70% going "
+   }
+  ],
+  "holdings": [
+   {
+    "due": false,
+    "name": "ISHARES PLC ISH $ TR BND 0-1YR ",
+    "ret": -0.0,
+    "stage": "initial",
+    "stop": -6.0,
+    "ticker": "IB01.L"
+   },
+   {
+    "due": false,
+    "name": "SHELL PLC ORD EUR0.07",
+    "ret": -1.1,
+    "stage": "initial",
+    "stop": -5.0,
+    "ticker": "SHEL.L"
+   }
+  ]
+ },
+ "comp": [
+  {
+   "cagr": 41.9,
+   "dd": -3.8,
+   "held": false,
+   "r2": 0.97,
+   "ticker": "CAH",
+   "up": 61
+  },
+  {
+   "cagr": 24.8,
+   "dd": -5.5,
+   "held": false,
+   "r2": 0.97,
+   "ticker": "AM",
+   "up": 61
+  },
+  {
+   "cagr": 60.9,
+   "dd": -20.1,
+   "held": false,
+   "r2": 0.96,
+   "ticker": "FTI",
+   "up": 67
+  },
+  {
+   "cagr": 41.9,
+   "dd": -10.0,
+   "held": false,
+   "r2": 0.96,
+   "ticker": "PWR",
+   "up": 58
+  },
+  {
+   "cagr": 29.4,
+   "dd": -9.5,
+   "held": false,
+   "r2": 0.96,
+   "ticker": "SMFG",
+   "up": 69
+  },
+  {
+   "cagr": 24.7,
+   "dd": 0.0,
+   "held": false,
+   "r2": 0.96,
+   "ticker": "CBOE",
+   "up": 64
+  },
+  {
+   "cagr": 34.7,
+   "dd": -0.2,
+   "held": false,
+   "r2": 0.96,
+   "ticker": "MCK",
+   "up": 69
+  },
+  {
+   "cagr": 31.5,
+   "dd": -11.4,
+   "held": false,
+   "r2": 0.96,
+   "ticker": "MUFG",
+   "up": 72
+  },
+  {
+   "cagr": 32.7,
+   "dd": 0.0,
+   "held": false,
+   "r2": 0.96,
+   "ticker": "R",
+   "up": 69
+  },
+  {
+   "cagr": 30.3,
+   "dd": -17.0,
+   "held": false,
+   "r2": 0.96,
+   "ticker": "CASY",
+   "up": 69
+  }
+ ],
+ "date": "2026-12-06",
+ "near": [
+  {
+   "r20": 254.4,
+   "ticker": "SLGL",
+   "why": "not in Bot A's quality third / under $2B"
+  },
+  {
+   "r20": 228.3,
+   "ticker": "EZGO",
+   "why": "price under $10"
+  },
+  {
+   "r20": 184.5,
+   "ticker": "BNAI",
+   "why": "not in Bot A's quality third / under $2B"
+  },
+  {
+   "r20": 163.3,
+   "ticker": "NUAI",
+   "why": "price under $10"
+  },
+  {
+   "r20": 119.1,
+   "ticker": "GOVX",
+   "why": "trades under $20M/day (bot minimum)"
+  },
+  {
+   "r20": 114.7,
+   "ticker": "SLS",
+   "why": "not in Bot A's quality third / under $2B"
+  },
+  {
+   "r20": 107.5,
+   "ticker": "TLS",
+   "why": "trades under $20M/day (bot minimum)"
+  },
+  {
+   "r20": 96.6,
+   "ticker": "CCTG",
+   "why": "trades under $20M/day (bot minimum)"
+  },
+  {
+   "r20": 83.2,
+   "ticker": "OTLY",
+   "why": "trades under $20M/day (bot minimum)"
+  },
+  {
+   "r20": 83.2,
+   "ticker": "BRBR",
+   "why": "not in Bot A's quality third / under $2B"
+  }
+ ],
+ "score": {
+  "A": {
+   "total": 4.41,
+   "week": 4.41
+  },
+  "B": {
+   "total": 1.35,
+   "week": 1.35
+  },
+  "C": {
+   "total": -0.2,
+   "week": -0.2
+  },
+  "QQQ": {
+   "total": -1.78,
+   "week": 0.53
+  },
+  "SPY": {
+   "total": -1.46,
+   "week": -0.03
+  }
+ },
+ "start": "2026-12-02"
+}
